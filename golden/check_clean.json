@@ -1,0 +1,12 @@
+{
+  "name": "check_clean",
+  "description": "clean file prints OK",
+  "args": [
+    "check",
+    "@golden/inputs/my_bushing.json"
+  ],
+  "exit": 0,
+  "stdout": "OK\n",
+  "stderr": "",
+  "files": {}
+}

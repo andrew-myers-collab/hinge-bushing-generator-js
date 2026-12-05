@@ -1,0 +1,12 @@
+{
+  "name": "check_bad_flange",
+  "description": "flange out of range, edge length",
+  "args": [
+    "check",
+    "@golden/inputs/bad_flange.json"
+  ],
+  "exit": 1,
+  "stdout": "HBG004 error: length 66 is out of range 4..60\nHBG004 error: flange_diameter 11.5 must be 0 or 12..30\n",
+  "stderr": "",
+  "files": {}
+}

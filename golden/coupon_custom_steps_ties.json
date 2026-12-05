@@ -1,0 +1,25 @@
+{
+  "name": "coupon_custom_steps_ties",
+  "description": "edge: exact tie values in step column",
+  "args": [
+    "coupon",
+    "--material",
+    "PA12",
+    "--pin",
+    "8",
+    "--knuckle",
+    "12.5",
+    "--hole-steps",
+    "0.125:0.5:0.125",
+    "--peg-steps",
+    "-0.1:0.1:0.05",
+    "--out",
+    "c2.json"
+  ],
+  "exit": 0,
+  "stdout": "idx  kind  step_mm  target_mm  model_mm\n  0  hole  +0.12       8.125      8.494\n  1  hole  +0.25       8.250      8.620\n  2  hole  +0.38       8.375      8.747\n  3  hole  +0.50       8.500      8.874\n  0  peg   -0.10      12.400     12.498\n  1  peg   -0.05      12.450     12.549\n  2  peg   +0.00      12.500     12.599\n  3  peg   +0.05      12.550     12.650\n  4  peg   +0.10      12.600     12.701\nWrote c2.json\n",
+  "stderr": "",
+  "files": {
+    "c2.json": "{\n  \"fileFormatVersion\": \"1\",\n  \"parameterSets\": {\n    \"coupon\": {\n      \"hole_d\": \"[8.4937, 8.6205, 8.7472, 8.8740]\",\n      \"peg_d\": \"[12.4982, 12.5488, 12.5994, 12.6500, 12.7006]\",\n      \"hole_depth\": \"6\",\n      \"peg_h\": \"6\",\n      \"gap\": \"3\",\n      \"engrave\": \"0.4\"\n    }\n  }\n}\n"
+  }
+}

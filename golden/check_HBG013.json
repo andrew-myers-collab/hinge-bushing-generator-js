@@ -1,0 +1,12 @@
+{
+  "name": "check_HBG013",
+  "description": "planted defect HBG013",
+  "args": [
+    "check",
+    "@golden/inputs/HBG013.json"
+  ],
+  "exit": 0,
+  "stdout": "HBG013 warning: long thin bushing; the print may warp\n",
+  "stderr": "",
+  "files": {}
+}

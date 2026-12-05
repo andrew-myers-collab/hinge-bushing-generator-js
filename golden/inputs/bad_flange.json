@@ -1,0 +1,13 @@
+{
+  "pin_diameter": 6,
+  "knuckle_bore": 10,
+  "length": 66,
+  "flange_diameter": 11.5,
+  "flange_thickness": 1.5,
+  "tilt_deg": 0,
+  "pin_fit": 0.2,
+  "knuckle_fit": 0,
+  "material": "PETG",
+  "fn": 48,
+  "line_width": 0.45
+}

@@ -1,0 +1,12 @@
+{
+  "name": "fit_ok",
+  "description": "clean results",
+  "args": [
+    "fit",
+    "@golden/inputs/coupon_results_ok.csv"
+  ],
+  "exit": 0,
+  "stdout": "Coupon results: pin clearance 0.15 mm (pin_fit 0.15), knuckle interference 0.10 mm (knuckle_fit 0.10)\n",
+  "stderr": "",
+  "files": {}
+}

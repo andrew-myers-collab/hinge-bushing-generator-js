@@ -1,0 +1,12 @@
+{
+  "name": "compute_text_HB-PA12-6",
+  "description": "clean preset HB-PA12-6, text line",
+  "args": [
+    "compute",
+    "@presets/HB-PA12-6.json"
+  ],
+  "exit": 0,
+  "stdout": "HB-PA12-6  bore 6.400 -> 6.744  OD 10.100 -> 10.171  L 20.000 -> 20.120  tilt 0.0  min wall 1.850\n",
+  "stderr": "",
+  "files": {}
+}

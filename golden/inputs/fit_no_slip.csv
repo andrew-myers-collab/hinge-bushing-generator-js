@@ -1,0 +1,6 @@
+kind,step_mm,result
+hole,-0.20,tight
+hole,-0.15,tight
+hole,0.50,loose
+peg,-0.10,slip
+peg,0.20,no_fit

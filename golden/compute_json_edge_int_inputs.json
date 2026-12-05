@@ -1,0 +1,14 @@
+{
+  "name": "compute_json_edge_int_inputs",
+  "description": "edge: integer inputs, JSON keeps integer D_t",
+  "args": [
+    "compute",
+    "--format",
+    "json",
+    "@golden/inputs/edge_flange.json"
+  ],
+  "exit": 0,
+  "stdout": "{\n  \"name\": \"edge_flange\",\n  \"d_t\": 6.2,\n  \"D_t\": 10,\n  \"d_m\": 6.433,\n  \"D_m\": 9.9798,\n  \"F_m\": 25.075,\n  \"L_m\": 20.04,\n  \"T_m\": 1.503,\n  \"e\": 0.0,\n  \"w_min\": 1.9\n}\n",
+  "stderr": "",
+  "files": {}
+}

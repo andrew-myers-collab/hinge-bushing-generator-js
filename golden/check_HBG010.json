@@ -1,0 +1,12 @@
+{
+  "name": "check_HBG010",
+  "description": "planted defect HBG010",
+  "args": [
+    "check",
+    "@golden/inputs/HBG010.json"
+  ],
+  "exit": 1,
+  "stdout": "HBG010 error: min wall -0.495 is under two lines (0.900)\n",
+  "stderr": "",
+  "files": {}
+}

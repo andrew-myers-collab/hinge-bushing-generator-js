@@ -1,0 +1,12 @@
+{
+  "name": "compute_text_HB-ASA-10",
+  "description": "clean preset HB-ASA-10, text line",
+  "args": [
+    "compute",
+    "@presets/HB-ASA-10.json"
+  ],
+  "exit": 0,
+  "stdout": "HB-ASA-10  bore 10.250 -> 10.535  OD 16.100 -> 16.146  L 24.000 -> 24.096  tilt 4.0  min wall 2.073\n",
+  "stderr": "",
+  "files": {}
+}

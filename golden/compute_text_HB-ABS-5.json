@@ -1,0 +1,12 @@
+{
+  "name": "compute_text_HB-ABS-5",
+  "description": "clean preset HB-ABS-5, text line",
+  "args": [
+    "compute",
+    "@presets/HB-ABS-5.json"
+  ],
+  "exit": 0,
+  "stdout": "HB-ABS-5  bore 5.250 -> 5.500  OD 8.100 -> 8.106  L 16.000 -> 16.064  tilt 0.0  min wall 1.425\n",
+  "stderr": "",
+  "files": {}
+}

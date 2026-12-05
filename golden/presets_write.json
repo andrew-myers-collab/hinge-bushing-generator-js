@@ -1,0 +1,13 @@
+{
+  "name": "presets_write",
+  "description": "presets command writes the preset file",
+  "args": [
+    "presets"
+  ],
+  "exit": 0,
+  "stdout": "Hinge bushing generator. Demonstration only. Not load rated.\nWrote presets/bushing_presets.json (5 synthetic presets, all valid)\n",
+  "stderr": "",
+  "files": {
+    "presets/bushing_presets.json": "{\n  \"fileFormatVersion\": \"1\",\n  \"parameterSets\": {\n    \"HB-ABS-5\": {\n      \"bore_d\": \"5.4999\",\n      \"outer_d\": \"8.1063\",\n      \"length\": \"16.064\",\n      \"flange_d\": \"0\",\n      \"flange_t\": \"1.004\",\n      \"tilt_deg\": \"0\",\n      \"fn\": \"48\"\n    },\n    \"HB-ASA-10\": {\n      \"bore_d\": \"10.5353\",\n      \"outer_d\": \"16.1463\",\n      \"length\": \"24.096\",\n      \"flange_d\": \"22.132\",\n      \"flange_t\": \"2.008\",\n      \"tilt_deg\": \"4\",\n      \"fn\": \"48\"\n    },\n    \"HB-PA12-6\": {\n      \"bore_d\": \"6.7442\",\n      \"outer_d\": \"10.1706\",\n      \"length\": \"20.12\",\n      \"flange_d\": \"14.168\",\n      \"flange_t\": \"1.509\",\n      \"tilt_deg\": \"0\",\n      \"fn\": \"48\"\n    },\n    \"HB-PETG-8\": {\n      \"bore_d\": \"8.4935\",\n      \"outer_d\": \"12.0861\",\n      \"length\": \"24.048\",\n      \"flange_d\": \"17.051\",\n      \"flange_t\": \"1.503\",\n      \"tilt_deg\": \"0\",\n      \"fn\": \"48\"\n    },\n    \"HB-PLA-6\": {\n      \"bore_d\": \"6.4266\",\n      \"outer_d\": \"10.0701\",\n      \"length\": \"20.02\",\n      \"flange_d\": \"14.028\",\n      \"flange_t\": \"1.5015\",\n      \"tilt_deg\": \"2\",\n      \"fn\": \"48\"\n    }\n  }\n}\n"
+  }
+}

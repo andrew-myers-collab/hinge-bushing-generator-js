@@ -1,0 +1,12 @@
+{
+  "name": "check_bad_values",
+  "description": "many input errors in one file",
+  "args": [
+    "check",
+    "@golden/inputs/bad_range.json"
+  ],
+  "exit": 1,
+  "stdout": "HBG001 error: unknown key 'color'\nHBG004 error: pin_diameter 30 is out of range 2..25\nHBG004 error: pin_fit 2 is out of range -0.2..1.0\nHBG005 error: unknown knuckle_fit name 'tight'\nHBG005 error: unknown material 'WOOD'\nHBG004 error: fn must be a whole number\n",
+  "stderr": "",
+  "files": {}
+}

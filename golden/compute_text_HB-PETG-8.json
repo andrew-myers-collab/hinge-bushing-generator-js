@@ -1,0 +1,12 @@
+{
+  "name": "compute_text_HB-PETG-8",
+  "description": "clean preset HB-PETG-8, text line",
+  "args": [
+    "compute",
+    "@presets/HB-PETG-8.json"
+  ],
+  "exit": 0,
+  "stdout": "HB-PETG-8  bore 8.250 -> 8.494  OD 12.100 -> 12.086  L 24.000 -> 24.048  tilt 0.0  min wall 1.925\n",
+  "stderr": "",
+  "files": {}
+}

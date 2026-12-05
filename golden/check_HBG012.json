@@ -1,0 +1,12 @@
+{
+  "name": "check_HBG012",
+  "description": "planted defect HBG012",
+  "args": [
+    "check",
+    "@golden/inputs/HBG012.json"
+  ],
+  "exit": 0,
+  "stdout": "HBG012 warning: flange lip is under two lines wide\n",
+  "stderr": "",
+  "files": {}
+}

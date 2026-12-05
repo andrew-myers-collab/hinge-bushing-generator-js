@@ -1,0 +1,12 @@
+{
+  "name": "check_HBG011",
+  "description": "planted defect HBG011",
+  "args": [
+    "check",
+    "@golden/inputs/HBG011.json"
+  ],
+  "exit": 1,
+  "stdout": "HBG011 error: no wall left between bore and outer diameter\n",
+  "stderr": "",
+  "files": {}
+}

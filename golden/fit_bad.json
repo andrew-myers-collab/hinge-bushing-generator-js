@@ -1,0 +1,12 @@
+{
+  "name": "fit_bad",
+  "description": "planted FIT001 and FIT003",
+  "args": [
+    "fit",
+    "@golden/inputs/coupon_results_bad.csv"
+  ],
+  "exit": 1,
+  "stdout": "FIT003 error: hole step 0.12 is not in the coupon step list\nFIT003 error: duplicate peg step 0.05\nFIT001 warning: hole results are not monotonic between 0.10 and 0.15\n",
+  "stderr": "",
+  "files": {}
+}

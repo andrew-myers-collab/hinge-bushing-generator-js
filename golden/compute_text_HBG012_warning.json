@@ -1,0 +1,12 @@
+{
+  "name": "compute_text_HBG012_warning",
+  "description": "planted warning on stderr, exit 0",
+  "args": [
+    "compute",
+    "@golden/inputs/HBG012.json"
+  ],
+  "exit": 0,
+  "stdout": "HBG012  bore 6.250 -> 6.427  OD 10.100 -> 10.070  L 20.000 -> 20.020  tilt 2.0  min wall 1.574\n",
+  "stderr": "HBG012 warning: flange lip is under two lines wide\n",
+  "files": {}
+}

@@ -1,0 +1,12 @@
+{
+  "name": "check_HBG014",
+  "description": "planted defect HBG014",
+  "args": [
+    "check",
+    "@golden/inputs/HBG014.json"
+  ],
+  "exit": 0,
+  "stdout": "HBG014 warning: tilt without a flange; mark the tilt direction by hand\n",
+  "stderr": "",
+  "files": {}
+}

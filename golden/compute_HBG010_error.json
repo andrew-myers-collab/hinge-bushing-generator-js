@@ -1,0 +1,12 @@
+{
+  "name": "compute_HBG010_error",
+  "description": "planted error, exit 1",
+  "args": [
+    "compute",
+    "@golden/inputs/HBG010.json"
+  ],
+  "exit": 1,
+  "stdout": "",
+  "stderr": "HBG010 error: min wall -0.495 is under two lines (0.900)\n",
+  "files": {}
+}

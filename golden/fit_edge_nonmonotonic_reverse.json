@@ -1,0 +1,12 @@
+{
+  "name": "fit_edge_nonmonotonic_reverse",
+  "description": "edge: rows out of step order are sorted before grading",
+  "args": [
+    "fit",
+    "@golden/inputs/fit_edge.csv"
+  ],
+  "exit": 0,
+  "stdout": "Coupon results: pin clearance 0.15 mm (pin_fit 0.15), knuckle interference 0.05 mm (knuckle_fit 0.05)\n",
+  "stderr": "",
+  "files": {}
+}

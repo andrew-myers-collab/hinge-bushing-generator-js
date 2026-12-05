@@ -1,0 +1,14 @@
+{
+  "name": "compute_json_HB-PLA-6",
+  "description": "clean case, JSON report",
+  "args": [
+    "compute",
+    "--format",
+    "json",
+    "@golden/inputs/HB-PLA-6.json"
+  ],
+  "exit": 0,
+  "stdout": "{\n  \"name\": \"HB-PLA-6\",\n  \"d_t\": 6.25,\n  \"D_t\": 10.1,\n  \"d_m\": 6.4266,\n  \"D_m\": 10.0701,\n  \"F_m\": 14.028,\n  \"L_m\": 20.02,\n  \"T_m\": 1.5015,\n  \"e\": 0.3492,\n  \"w_min\": 1.5739\n}\n",
+  "stderr": "",
+  "files": {}
+}

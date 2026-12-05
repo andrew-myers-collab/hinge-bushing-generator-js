@@ -1,0 +1,12 @@
+{
+  "name": "fit_no_slip",
+  "description": "FIT002 both kinds",
+  "args": [
+    "fit",
+    "@golden/inputs/fit_no_slip.csv"
+  ],
+  "exit": 1,
+  "stdout": "FIT002 error: no hole step graded slip\nFIT002 error: no peg step graded tight\n",
+  "stderr": "",
+  "files": {}
+}
