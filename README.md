@@ -2,6 +2,8 @@ CAUTION: Do not use a printed bushing where a failure can drop a door, gate, or 
 
 # hinge-bushing-generator-js
 
+[![ci](https://github.com/andrew-myers-collab/hinge-bushing-generator-js/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/hinge-bushing-generator-js/actions/workflows/ci.yml)
+
 JavaScript port (Node 22, no dependencies) of `hinge-bushing-generator`, which is a Python tool.
 
 ## Problem
